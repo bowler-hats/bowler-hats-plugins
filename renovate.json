@@ -1,0 +1,33 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>bowler-hats/.github:renovate-config"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^\\.claude-plugin/marketplace\\.json$/"
+      ],
+      "matchStrings": [
+        "\"url\": \"(?<packageName>https://github\\.com/bowler-hats/(?<depName>[^\"/]+)\\.git)\",\\s+\"path\": \"[^\"]+\",\\s+\"ref\": \"(?<currentValue>v[^\"]+)\",\\s+\"sha\": \"(?<currentDigest>[0-9a-f]{40})\""
+      ],
+      "datasourceTemplate": "git-tags",
+      "versioningTemplate": "semver-coerced"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Lines of the catalogue: a published version of one of our plugins, already reviewed in its own repository.",
+      "matchFileNames": [
+        ".claude-plugin/marketplace.json"
+      ],
+      "groupName": null,
+      "schedule": [
+        "at any time"
+      ],
+      "automerge": true,
+      "minimumReleaseAge": null
+    }
+  ]
+}
