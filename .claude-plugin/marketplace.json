@@ -1,0 +1,20 @@
+{
+  "name": "bowler-hats-plugins",
+  "owner": {
+    "name": "Bowler Hats"
+  },
+  "description": "Skills and plugins for Claude by Bowler Hats, each developed in its own repository.",
+  "plugins": [
+    {
+      "name": "rfn1178",
+      "description": "Find, sort and check a name for a project, package, domain or brand.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/bowler-hats/RFN1178.git",
+        "path": "plugin",
+        "ref": "v1.0.0",
+        "sha": "7f86ece2f61a2a719eeca0e6ce12a0082d4e9c84"
+      }
+    }
+  ]
+}
