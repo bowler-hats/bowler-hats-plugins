@@ -1,6 +1,6 @@
 # bowler-hats-plugins
 
-Skills and plugins for [Claude](https://claude.ai) by [Bowler Hats](https://github.com/bowler-hats), in one place. Add this catalog once: it follows the published versions of each plugin.
+**Skills and plugins for [Claude](https://claude.ai) by [Bowler Hats](https://github.com/bowler-hats).** Add this catalog once: it follows the published versions of each plugin.
 
 | Plugin | What it does |
 |---|---|
