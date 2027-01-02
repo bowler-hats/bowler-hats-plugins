@@ -12,8 +12,8 @@
         "source": "git-subdir",
         "url": "https://github.com/bowler-hats/RFN1178.git",
         "path": "plugin",
-        "ref": "v1.0.1",
-        "sha": "8d767b55dbfcaa5708a32383ea6476cb125db3b7"
+        "ref": "v1.0.2",
+        "sha": "0cb34b230205a48b1521f25f372bd4f084acd73d"
       }
     }
   ]
